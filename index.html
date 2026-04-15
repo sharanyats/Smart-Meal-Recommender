@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Meal Recommender 2.0</title>
+    <!-- Bypass Hotlink Protection for Images -->
+    <meta name="referrer" content="no-referrer">
+    <!-- Link to our stylesheet -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Meal Recommender</h1>
+        <p>Find the perfect meal for your day!</p>
+        
+        <!-- Form sends data to process.php using POST method -->
+        <form action="process.php" method="POST">
+            
+            <!-- NEW FILTER ADDED: Meal Time -->
+            <label for="time">Meal Time:</label>
+            <select name="time" id="time" required>
+                <option value="">--Select Time--</option>
+                <option value="Breakfast">Breakfast</option>
+                <option value="Lunch">Lunch</option>
+                <option value="Dinner">Dinner</option>
+            </select>
+
+            <label for="type">Food Type:</label>
+            <select name="type" id="type" required>
+                <option value="">--Select Type--</option>
+                <option value="Veg">Veg</option>
+                <option value="Non-Veg">Non-Veg</option>
+            </select>
+
+            <label for="cuisine">Cuisine:</label>
+            <select name="cuisine" id="cuisine" required>
+                <option value="">--Select Cuisine--</option>
+                <option value="Indian">Indian</option>
+                <option value="Chinese">Chinese</option>
+                <option value="Fast Food">Fast Food</option>
+            </select>
+
+            <label for="mood">Mood:</label>
+            <select name="mood" id="mood" required>
+                <option value="">--Select Mood--</option>
+                <option value="Spicy">Spicy</option>
+                <option value="Sweet">Sweet</option>
+                <option value="Light">Light</option>
+            </select>
+
+            <input type="submit" name="submit" value="Get Recommendations">
+        </form>
+    </div>
+</body>
+</html>

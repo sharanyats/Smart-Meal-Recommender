@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<foods>
+    <!-- BREAKFAST VEG -->
+    <food>
+        <name>Idli Sambar</name><type>Veg</type><cuisine>Indian</cuisine><mood>Light</mood><time>Breakfast</time>
+        <image>https://foodish-api.com/images/idli/idli1.jpg</image>
+    </food>
+    <food>
+        <name>Poha</name><type>Veg</type><cuisine>Indian</cuisine><mood>Light</mood><time>Breakfast</time>
+        <image>https://foodish-api.com/images/rice/rice1.jpg</image>
+    </food>
+    <food>
+        <name>Masala Dosa</name><type>Veg</type><cuisine>Indian</cuisine><mood>Spicy</mood><time>Breakfast</time>
+        <image>https://foodish-api.com/images/dosa/dosa1.jpg</image>
+    </food>
+    <food>
+        <name>Aloo Paratha</name><type>Veg</type><cuisine>Indian</cuisine><mood>Spicy</mood><time>Breakfast</time>
+        <image>https://foodish-api.com/images/samosa/samosa1.jpg</image>
+    </food>
+    <food>
+        <name>Veg Cheese Sandwich</name><type>Veg</type><cuisine>Fast Food</cuisine><mood>Light</mood><time>Breakfast</time>
+        <image>https://foodish-api.com/images/burger/burger1.jpg</image>
+    </food>
+
+    <!-- BREAKFAST NON-VEG -->
+    <food>
+        <name>Egg Toast</name><type>Non-Veg</type><cuisine>Fast Food</cuisine><mood>Light</mood><time>Breakfast</time>
+        <image>https://www.themealdb.com/images/media/meals/1550441882.jpg</image>
+    </food>
+    <food>
+        <name>Spicy Omelette</name><type>Non-Veg</type><cuisine>Indian</cuisine><mood>Spicy</mood><time>Breakfast</time>
+        <image>https://www.themealdb.com/images/media/meals/1550441882.jpg</image>
+    </food>
+    <food>
+        <name>Chicken Sausage Muffin</name><type>Non-Veg</type><cuisine>Fast Food</cuisine><mood>Spicy</mood><time>Breakfast</time>
+        <image>https://www.themealdb.com/images/media/meals/wruwrr1511553748.jpg</image>
+    </food>
+
+    <!-- LUNCH VEG -->
+    <food>
+        <name>Paneer Tikka Masala</name><type>Veg</type><cuisine>Indian</cuisine><mood>Spicy</mood><time>Lunch</time>
+        <image>https://foodish-api.com/images/butter-chicken/butter-chicken2.jpg</image>
+    </food>
+    <food>
+        <name>Dal Makhani &amp; Rice</name><type>Veg</type><cuisine>Indian</cuisine><mood>Light</mood><time>Lunch</time>
+        <image>https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg</image>
+    </food>
+    <food>
+        <name>Veg Hakka Noodles</name><type>Veg</type><cuisine>Chinese</cuisine><mood>Spicy</mood><time>Lunch</time>
+        <image>https://foodish-api.com/images/pasta/pasta2.jpg</image>
+    </food>
+    <food>
+        <name>Veg Fried Rice</name><type>Veg</type><cuisine>Chinese</cuisine><mood>Light</mood><time>Lunch</time>
+        <image>https://foodish-api.com/images/rice/rice2.jpg</image>
+    </food>
+    <food>
+        <name>Sweet Shahi Paneer</name><type>Veg</type><cuisine>Indian</cuisine><mood>Sweet</mood><time>Lunch</time>
+        <image>https://foodish-api.com/images/butter-chicken/butter-chicken3.jpg</image>
+    </food>
+
+    <!-- LUNCH NON-VEG -->
+    <food>
+        <name>Chicken Curry Bowl</name><type>Non-Veg</type><cuisine>Indian</cuisine><mood>Spicy</mood><time>Lunch</time>
+        <image>https://www.themealdb.com/images/media/meals/1529446352.jpg</image>
+    </food>
+    <food>
+        <name>Chicken Dum Biryani</name><type>Non-Veg</type><cuisine>Indian</cuisine><mood>Spicy</mood><time>Lunch</time>
+        <image>https://foodish-api.com/images/biryani/biryani2.jpg</image>
+    </food>
+    <food>
+        <name>Chilli Chicken &amp; Rice</name><type>Non-Veg</type><cuisine>Chinese</cuisine><mood>Spicy</mood><time>Lunch</time>
+        <image>https://foodish-api.com/images/butter-chicken/butter-chicken1.jpg</image>
+    </food>
+    <food>
+        <name>Grilled Chicken Pasta</name><type>Non-Veg</type><cuisine>Fast Food</cuisine><mood>Light</mood><time>Lunch</time>
+        <image>https://foodish-api.com/images/pasta/pasta1.jpg</image>
+    </food>
+
+    <!-- DINNER VEG -->
+    <food>
+        <name>Sweet Corn Soup</name><type>Veg</type><cuisine>Chinese</cuisine><mood>Light</mood><time>Dinner</time>
+        <image>https://www.themealdb.com/images/media/meals/wpputp1511812960.jpg</image>
+    </food>
+    <food>
+        <name>Cheese Veg Burger</name><type>Veg</type><cuisine>Fast Food</cuisine><mood>Light</mood><time>Dinner</time>
+        <image>https://foodish-api.com/images/burger/burger2.jpg</image>
+    </food>
+    <food>
+        <name>Veggie Supreme Pizza</name><type>Veg</type><cuisine>Fast Food</cuisine><mood>Spicy</mood><time>Dinner</time>
+        <image>https://foodish-api.com/images/pizza/pizza1.jpg</image>
+    </food>
+    <food>
+        <name>Malai Kofta &amp; Naan</name><type>Veg</type><cuisine>Indian</cuisine><mood>Sweet</mood><time>Dinner</time>
+        <image>https://www.themealdb.com/images/media/meals/syqypv1486981727.jpg</image>
+    </food>
+    <food>
+        <name>Dessert Gulab Jamun</name><type>Veg</type><cuisine>Indian</cuisine><mood>Sweet</mood><time>Dinner</time>
+        <image>https://foodish-api.com/images/dessert/dessert4.jpg</image>
+    </food>
+
+    <!-- DINNER NON-VEG -->
+    <food>
+        <name>Chicken Pepperoni Pizza</name><type>Non-Veg</type><cuisine>Fast Food</cuisine><mood>Spicy</mood><time>Dinner</time>
+        <image>https://foodish-api.com/images/pizza/pizza2.jpg</image>
+    </food>
+    <food>
+        <name>Tandoori Chicken</name><type>Non-Veg</type><cuisine>Indian</cuisine><mood>Spicy</mood><time>Dinner</time>
+        <image>https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg</image>
+    </food>
+    <food>
+        <name>Light Chicken Salad</name><type>Non-Veg</type><cuisine>Fast Food</cuisine><mood>Light</mood><time>Dinner</time>
+        <image>https://www.themealdb.com/images/media/meals/rxvxsg1511553394.jpg</image>
+    </food>
+    <food>
+        <name>Butter Chicken &amp; Roti</name><type>Non-Veg</type><cuisine>Indian</cuisine><mood>Sweet</mood><time>Dinner</time>
+        <image>https://foodish-api.com/images/butter-chicken/butter-chicken1.jpg</image>
+    </food>
+</foods>

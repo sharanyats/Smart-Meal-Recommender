@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Dynamic Soft Gradient Background & Premium Font */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Glassmorphism Effect for the Main Container */
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.85); /* Semi-transparent white */
+    backdrop-filter: blur(16px); /* Blurs what is behind the container */
+    -webkit-backdrop-filter: blur(16px);
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08); /* Deep soft shadow */
+}
+
+/* Typography Upgrades */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+}
+
+p {
+    text-align: center;
+    color: #636e72;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Centering the Form elegantly */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Form Elements Design */
+label { 
+    display: block; 
+    margin-top: 25px; 
+    font-weight: 600; 
+    color: #2d3436; 
+    font-size: 0.95rem;
+}
+
+select { 
+    width: 100%; 
+    padding: 14px 20px; 
+    margin-top: 8px; 
+    border-radius: 12px; 
+    border: 2px solid #dfe6e9;
+    background-color: #fdfdfd;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #2d3436;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+    /* Custom Dropdown Arrow */
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%232d3436%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.4-12.8z%22%2F%3E%3C%2Fsvg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1.2rem top 50%;
+    background-size: 0.8rem auto;
+}
+
+select:focus {
+    border-color: #6c5ce7;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(108, 92, 231, 0.15);
+}
+
+/* Stunning Submit Button with Gradient and Shadow */
+input[type="submit"] {
+    width: 100%; 
+    padding: 16px; 
+    margin-top: 40px;
+    background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
+    color: white; 
+    border: none;
+    border-radius: 12px; 
+    cursor: pointer; 
+    font-size: 1.15rem; 
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 20px rgba(108, 92, 231, 0.3);
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+input[type="submit"]:hover { 
+    transform: translateY(-4px); /* Lifts up slightly */
+    box-shadow: 0 15px 25px rgba(108, 92, 231, 0.4);
+}
+input[type="submit"]:active {
+    transform: translateY(0px); /* Pressed down feel */
+}
+
+/* -------------------------------------- */
+/* RESULTS PAGE STYLING (Cards Grid)      */
+/* -------------------------------------- */
+
+.results-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 30px;
+    margin-top: 40px;
+    justify-content: center;
+}
+
+/* Premium Floating Card Design */
+.card {
+    background: #ffffff;
+    border: none;
+    border-radius: 18px;
+    width: 270px; 
+    box-shadow: 0 12px 25px rgba(0,0,0,0.06); 
+    text-align: left;
+    overflow: hidden; /* Keeps image corners rounded */
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-12px); /* Smooth levitation */
+    box-shadow: 0 22px 35px rgba(0,0,0,0.12); /* Larger shadow when hovering */
+}
+
+/* Cover Image inside the card */
+.card-img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-bottom: 1px solid #f1f2f6; /* Soft separator */
+}
+
+/* Internal Card Padding */
+.card h3, .card p, .card .badge {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.card h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #2d3436;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.card p {
+    margin: 6px 0;
+    color: #636e72;
+    font-size: 0.95rem;
+    text-align: left;
+}
+.card p:last-child {
+    margin-bottom: 25px; /* Spacers at bottom of card */
+}
+
+.card p strong {
+    color: #2d3436;
+    font-weight: 600;
+}
+
+/* Score Badges */
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    margin-bottom: 15px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 20px;
+    width: fit-content;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-perfect {
+    background: #00b894; /* Mint green */
+    color: white;
+}
+
+.badge-good {
+    background: #fdcb6e; /* Warm yellow */
+    color: #2d3436;
+}
+
+/* Failsafe Text */
+.no-match-msg {
+    color: #d63031;
+    font-size: 1.3rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* Today's Special Card Highlight */
+.special-card {
+    border: 3px solid #fdcb6e;
+    box-shadow: 0 0 25px rgba(253, 203, 110, 0.3);
+}
+
+/* Interactive Back Button */
+a.back-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    color: #6c5ce7;
+    background-color: transparent;
+    border: 2px solid #6c5ce7;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1rem;
+    width: max-content;
+    margin-left: auto;
+    margin-right: auto;
+    transition: all 0.3s ease;
+}
+
+a.back-btn:hover { 
+    background-color: #6c5ce7; 
+    color: #fff;
+    box-shadow: 0 10px 20px rgba(108, 92, 231, 0.25);
+    transform: translateY(-2px);
+}
